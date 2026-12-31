@@ -184,6 +184,6 @@ non-finite value slipping past a magnitude check, now the reason
 
 ## License
 
-PolyForm Noncommercial 1.0.0. Free for personal, research, and noncommercial
-use. Commercial use requires a separate license from the author. See
-[LICENSE](LICENSE), and [USAGE.md](USAGE.md) for how to run and integrate it.
+Apache License 2.0. Free to use, change and share, also commercially. See
+[LICENSE](LICENSE) and [NOTICE](NOTICE), and [USAGE.md](USAGE.md) for how to run
+and integrate it.
