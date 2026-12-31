@@ -133,5 +133,5 @@ gov = Governor(policy=policy,
 
 ## License
 
-PolyForm Noncommercial 1.0.0. Free for personal, research, and noncommercial
-use. Commercial use requires a separate license from the author. See `LICENSE`.
+Apache License 2.0. Free to use, change and share, also commercially. See
+`LICENSE` and `NOTICE`.
